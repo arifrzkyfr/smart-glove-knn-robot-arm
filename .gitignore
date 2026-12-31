@@ -1,0 +1,37 @@
+firmware/smartglove/secrets.h
+# secrets
+.env
+.env.*
+!.env.example
+firmware/smartglove/secrets.h
+
+# Laravel / Node
+web/vendor/
+web/node_modules/
+web/storage/*.key
+web/storage/logs/
+web/storage/framework/cache/
+web/storage/framework/sessions/
+web/storage/framework/views/
+web/public/build/
+web/public/hot
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# RoboDK & dokumen (file besar / bukan kode)
+*.rdk.bak
+*.rar
+*.zip
+*.docx
+*.pptx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
