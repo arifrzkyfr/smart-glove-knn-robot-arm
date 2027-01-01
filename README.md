@@ -127,4 +127,9 @@ file, pilih `dataset/Dataset_SmartGlove_2026-07-14.xlsx`.
 
 ## Lisensi
 
-Belum ditentukan. Selama belum ada file `LICENSE`, semua hak dilindungi oleh penulis.
+Kode sumber, dataset, dan notebook karya penulis dilisensikan di bawah [MIT License](LICENSE).
+
+Pengecualian: scene `robodk-service/SkripsiArif.rdk` kemungkinan memuat model robot dan
+gripper dari pustaka RoboDK (KUKA, Robotiq). Hak cipta model itu tetap milik pemiliknya
+masing-masing dan tidak tercakup lisensi MIT. RoboDK adalah perangkat lunak berlisensi
+tersendiri.
