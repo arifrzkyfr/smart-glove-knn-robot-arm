@@ -11,11 +11,14 @@ Penulis: Arif Rizky Furqony.
 > (K = 5, dataset 297 sampel mentah). Perubahan setelah tag itu tidak tercakup di skripsi.
 
 ## Arsitektur
+
+~~~text
 ESP32 + sensor --HTTP POST--> Laravel API (:8000, MySQL) --> Flask KNN (:5000)
-                                      | |
-                               Dashboard React label gestur (0-4)
+                                      |                              |
+                               Dashboard React             label gestur (0-4)
                                       |
                                       +--> RoboDK service (:5050) --> robot KUKA (RoboDK)
+~~~
 
 | Lapisan | Komponen |
 |---|---|
@@ -93,14 +96,22 @@ dibutuhkan untuk bagian robot), Arduino IDE dengan board ESP32.
 1. **Firmware.** Di `firmware/smartglove/`, salin `secrets.example.h` menjadi `secrets.h`
    dan isi SSID, password WiFi, dan alamat server (IP laptop, port 8000). Unggah ke ESP32.
 2. **Flask KNN.**
-cd flask-knn
-pip install -r requirements.txt
-python receiver.py # port 5000
+
+   ~~~bash
+   cd flask-knn
+   pip install -r requirements.txt
+   python receiver.py          # port 5000
+   ~~~
+
 3. **Laravel dan dashboard.** Lihat [web/README.md](web/README.md).
 4. **RoboDK.** Buka `robodk-service/SkripsiArif.rdk` di aplikasi RoboDK, lalu:
-cd robodk-service
-pip install -r requirements.txt
-python robodk_service.py # port 5050
+
+   ~~~bash
+   cd robodk-service
+   pip install -r requirements.txt
+   python robodk_service.py    # port 5050
+   ~~~
+
 5. Buka dashboard, rekam dataset gestur (halaman Gestur), tekan **Train Model**, lalu
    buka halaman Monitoring.
 

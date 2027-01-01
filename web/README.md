@@ -29,16 +29,18 @@ Tiga tabel: `profiles`, `gesture_profiles` (ringkasan per profil dan gestur), da
 `gesture_samples` (sampel mentah beserta nilai ternormalisasi).
 
 ## Instalasi
+
+~~~bash
 cd web
 composer install
 cp .env.example .env
 php artisan key:generate
-isi DB_DATABASE, DB_USERNAME, DB_PASSWORD di .env, lalu buat databasenya di MySQL
-
+# isi DB_DATABASE, DB_USERNAME, DB_PASSWORD di .env, lalu buat databasenya di MySQL
 php artisan migrate
 npm install
 npm run dev
 php artisan serve --host=0.0.0.0 --port=8000
+~~~
 
 `--host=0.0.0.0` dibutuhkan agar ESP32 di jaringan yang sama bisa menjangkau server.
 
